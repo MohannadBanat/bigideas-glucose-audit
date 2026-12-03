@@ -1,0 +1,7 @@
+exp,inputs,evaluation,r2_check,citl,citl_lo,citl_hi,slope,slope_lo,slope_hi
+E1,FULL-KL,RANDOM,0.612,0.0,-1.08,0.95,1.18,1.13,1.23
+E3,ELAPSED+ID+P,RANDOM,0.763,-0.01,-0.08,0.07,1.14,1.11,1.17
+E2,FULL-KL,LOPO,0.071,0.14,-4.43,4.11,0.78,0.34,1.2
+E2,FULL-KL (ridge),LOPO,0.059,0.18,-3.96,4.33,0.7,0.28,1.07
+E4,TIME+MEAL+ID,LOPO (14),0.177,-0.82,-5.23,3.43,0.89,0.67,1.2
+E4,FULL-B,LOPO (14),0.208,-0.72,-5.15,3.63,0.91,0.69,1.23
