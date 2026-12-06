@@ -4,7 +4,7 @@ title: "S1 Checklist. Completed TRIPOD+AI checklist"
 
 **S1 Checklist.** Completed TRIPOD+AI checklist [Collins et al., BMJ 2024;385:e078378] for "Temporal Leakage Inflates Reported Accuracy of Wrist-Wearable Glucose Estimation: A Pre-Registered Re-Evaluation". The study re-implements and evaluates published glucose-estimation models and compares them with shortcut-only and constant baselines; items marked D (development only) are answered for the re-implemented models. Section numbers refer to the manuscript.
 
-Authors: Mohannad Banat, Hamza Abu Owida, Ayoub Alsarhan, Dimah Al-Fraihat, Abdulmohsen Algarni. Corresponding authors: Hamza Abu Owida (Al-Ahliyya Amman University, Amman, Jordan; QQEMAIL_HAOQQ) and Abdulmohsen Algarni (King Khalid University, Abha, Saudi Arabia; QQEMAIL_AAQQ).
+Authors: Mohannad Banat, Hamza Abu Owida, Ayoub Alsarhan, Dimah Al-Fraihat, Abdulmohsen Algarni. Corresponding author: Hamza Abu Owida (Al-Ahliyya Amman University, Amman, Jordan; QQEMAIL_HAOQQ).
 
 | Item | Topic | Where reported / response |
 |---|---|---|

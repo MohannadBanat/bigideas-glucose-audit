@@ -121,7 +121,7 @@ No registered or exploratory number was changed. E-mail addresses never appear i
 
 **Short title:** Temporal leakage in wrist-wearable glucose estimation
 
-Mohannad Banat^1^, Hamza Abu Owida^1\\*^, Ayoub Alsarhan^2^, Dimah Al-Fraihat^3^, Abdulmohsen Algarni^4\\*^
+Mohannad Banat^1^, Hamza Abu Owida^1\\*^, Ayoub Alsarhan^2^, Dimah Al-Fraihat^3^, Abdulmohsen Algarni^4^
 
 ^1^ Department of Medical Engineering, Faculty of Engineering, Al-Ahliyya Amman University, Amman, Jordan
 
@@ -131,9 +131,9 @@ Mohannad Banat^1^, Hamza Abu Owida^1\\*^, Ayoub Alsarhan^2^, Dimah Al-Fraihat^3^
 
 ^4^ Department of Computer Science, King Khalid University, Abha, Saudi Arabia
 
-\\* Corresponding authors
+\\* Corresponding author
 
-E-mail: QQEMAIL_HAOQQ (Hamza Abu Owida); QQEMAIL_AAQQ (Abdulmohsen Algarni)
+E-mail: QQEMAIL_HAOQQ (Hamza Abu Owida)
 
 ## Abstract
 
@@ -198,6 +198,8 @@ E = sub(E, [
     ("\"Condense the manuscript to the journal's word limit without changing any number\"",
      "\"Condense the manuscript to the journal's word limit without changing any number\"; \"Reformat the manuscript for PLOS Digital Health without changing any number\""),
 ])
+E = sub(E, [("Corresponding authors: Hamza Abu Owida, Department of Medical Engineering, Faculty of Engineering, Al-Ahliyya Amman University, Amman 19328, Jordan (QQEMAIL_HAOQQ); Abdulmohsen Algarni, Department of Computer Science, King Khalid University, Abha 61421, Saudi Arabia (QQEMAIL_AAQQ)",
+     "Corresponding author: Hamza Abu Owida, Department of Medical Engineering, Faculty of Engineering, Al-Ahliyya Amman University, Amman 19328, Jordan (QQEMAIL_HAOQQ)")])  # sole corresponding author (authors' decision, 6 Dec 2026)
 E = E.replace("(main text, Fig. 1;", "(main text, Fig 1;")
 E = common(E)
 E = re.sub(r"!\[\*\*Fig ([AB])\*\* ", r"![**Fig \1.** ", E)
@@ -223,8 +225,11 @@ C = sub(C, [
     ("| 18f | Code sharing | Section 2.6 and Statements and Declarations: Code availability (Zenodo, GitHub). |",
      "| 18f | Code sharing | Section 2.6 and the Data Availability Statement (Zenodo, GitHub; MIT licence). |"),
 ])
+C = sub(C, [("Corresponding authors: Hamza Abu Owida (Al-Ahliyya Amman University, Amman, Jordan; QQEMAIL_HAOQQ) and Abdulmohsen Algarni (King Khalid University, Abha, Saudi Arabia; QQEMAIL_AAQQ).",
+     "Corresponding author: Hamza Abu Owida (Al-Ahliyya Amman University, Amman, Jordan; QQEMAIL_HAOQQ).")])
 C = common(C)
 assert "Online Resource" not in C and "Journal of Medical Systems" not in C and "Table S" not in C
 assert "Statements and Declarations" not in C, re.findall(r".*Statements and Declarations.*", C)
+assert all("QQEMAIL_AAQQ" not in x for x in (out, E, C)), "Hamza Abu Owida is the sole corresponding author"
 (HERE / "S1_Checklist.md").write_text(C)
 print("wrote manuscript_plosdh.md, S1_Appendix.md, S1_Checklist.md")

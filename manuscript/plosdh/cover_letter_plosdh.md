@@ -26,5 +26,4 @@ Thank you for considering our manuscript.
 Yours sincerely,
 
 Hamza Abu Owida (corresponding author), Department of Medical Engineering, Faculty of Engineering, Al-Ahliyya Amman University, Amman 19328, Jordan; QQEMAIL_HAOQQ\
-Abdulmohsen Algarni (corresponding author), Department of Computer Science, King Khalid University, Abha 61421, Saudi Arabia; QQEMAIL_AAQQ\
 On behalf of all authors: Mohannad Banat, Hamza Abu Owida, Ayoub Alsarhan, Dimah Al-Fraihat and Abdulmohsen Algarni

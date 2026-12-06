@@ -11,7 +11,7 @@ No registered or exploratory number was changed. E-mail addresses never appear i
 
 **Short title:** Temporal leakage in wrist-wearable glucose estimation
 
-Mohannad Banat^1^, Hamza Abu Owida^1\*^, Ayoub Alsarhan^2^, Dimah Al-Fraihat^3^, Abdulmohsen Algarni^4\*^
+Mohannad Banat^1^, Hamza Abu Owida^1\*^, Ayoub Alsarhan^2^, Dimah Al-Fraihat^3^, Abdulmohsen Algarni^4^
 
 ^1^ Department of Medical Engineering, Faculty of Engineering, Al-Ahliyya Amman University, Amman, Jordan
 
@@ -21,9 +21,9 @@ Mohannad Banat^1^, Hamza Abu Owida^1\*^, Ayoub Alsarhan^2^, Dimah Al-Fraihat^3^,
 
 ^4^ Department of Computer Science, King Khalid University, Abha, Saudi Arabia
 
-\* Corresponding authors
+\* Corresponding author
 
-E-mail: QQEMAIL_HAOQQ (Hamza Abu Owida); QQEMAIL_AAQQ (Abdulmohsen Algarni)
+E-mail: QQEMAIL_HAOQQ (Hamza Abu Owida)
 
 ## Abstract
 

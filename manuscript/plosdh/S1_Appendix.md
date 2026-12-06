@@ -8,7 +8,7 @@ Supporting information for: Temporal leakage inflates reported accuracy of wrist
 
 Mohannad Banat, Hamza Abu Owida, Ayoub Alsarhan, Dimah Al-Fraihat, Abdulmohsen Algarni
 
-Corresponding authors: Hamza Abu Owida, Department of Medical Engineering, Faculty of Engineering, Al-Ahliyya Amman University, Amman 19328, Jordan (QQEMAIL_HAOQQ); Abdulmohsen Algarni, Department of Computer Science, King Khalid University, Abha 61421, Saudi Arabia (QQEMAIL_AAQQ)
+Corresponding author: Hamza Abu Owida, Department of Medical Engineering, Faculty of Engineering, Al-Ahliyya Amman University, Amman 19328, Jordan (QQEMAIL_HAOQQ)
 
 Supplementary methods and results. Every number is copied from a file under `results/` in the archived code (https://doi.org/10.5281/zenodo.24448197), except Table D, which was computed after the registered run (see Section S5).
 
